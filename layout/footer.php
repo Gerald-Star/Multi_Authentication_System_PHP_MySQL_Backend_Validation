@@ -1,7 +1,7 @@
 <!---Footer section-->
 
 
-<footer class="py-5" style="background-color:#eef0f2">
+<footer class="py-5 mt-5" style="background-color:#eef0f2">
   <div class="container">
     <div class="row">
       <div class="col-md-6">
@@ -21,6 +21,10 @@
 <script src=" https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
   integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
 </script>
+
+
+
+
 </body>
 
 </html>

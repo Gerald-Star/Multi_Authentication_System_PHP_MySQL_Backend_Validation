@@ -1,9 +1,14 @@
 <?php
 // Start the session
-session_start();
+//session_start();
 
+require_once __DIR__ . '/../init.php'; // correct path to init.php
 
-$authenticated = false; // Variable to track authentication status
+//* Variable to track authentication status
+$authenticated = false; 
+if(isset($_SESSION['email'])) {
+    $authenticated = true;
+}
 
 // Include database connection
 
@@ -25,6 +30,10 @@ $authenticated = false; // Variable to track authentication status
   <link rel="icon" type="images/logo.png">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
     integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
 </head>
 
 <body>
@@ -41,7 +50,7 @@ $authenticated = false; // Variable to track authentication status
       <div class="collapse navbar-collapse" id="navbarSupportedContent">
         <ul class="navbar-nav me-auto mb-2 mb-lg-0">
           <li class="nav-item">
-            <a class="nav-link text-dark" href="/index.php">Home</a>
+            <a class="nav-link text-dark" href="/REG_AUTH/index.php">Home</a>
           </li>
         </ul>
 
@@ -58,12 +67,12 @@ $authenticated = false; // Variable to track authentication status
               Admin
             </a>
             <ul class="dropdown-menu">
-              <li><a class="dropdown-item" href="/profile.php">Profile</a></li>
+              <li><a class="dropdown-item" href="/REG_AUTH/profile.php">Profile</a></li>
 
               <li>
                 <hr class="dropdown-divider">
               </li>
-              <li><a class="dropdown-item" href="/logout.php">Logout</a></li>
+              <li><a class="dropdown-item" href="/REG_AUTH/logout.php">Logout</a></li>
             </ul>
           </li>
         </ul>
@@ -75,11 +84,11 @@ $authenticated = false; // Variable to track authentication status
         <ul class="navbar-nav">
 
           <li class="nav-item">
-            <a class="btn btn-outline-primary me-2" href="/register.php">Register</a>
+            <a class="btn btn-outline-primary me-2" href="/REG_AUTH/register.php">Register</a>
           </li>
 
           <li class="nav-item">
-            <a class="btn btn-primary" href="/login.php">Login</a>
+            <a class="btn btn-primary" href="/REG_AUTH/login.php">Login</a>
           </li>
         </ul>
 
